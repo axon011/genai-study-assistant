@@ -43,3 +43,6 @@ uploads/
 node_modules/
 dist/
 build/
+
+# local agent config
+.acpxrc.json
