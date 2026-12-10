@@ -1,5 +1,7 @@
 # GenAI Study Assistant - Architecture & Implementation Plan
 
+> **Planning document, not the current state.** The code defaults to `glm-4.5` through an OpenAI-compatible API (`LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`). There is no Azure deployment and no CI/CD pipeline; those are plans only.
+
 > Full-stack AI application that generates summaries, flashcards, and quiz questions from uploaded study materials.
 > FastAPI | React + TypeScript | GPT-4o | SSE Streaming | Docker | Azure
 
